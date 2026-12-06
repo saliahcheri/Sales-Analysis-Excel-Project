@@ -1,26 +1,39 @@
-Excel Data Analysis Project
-Project Overview
 
-This project uses Microsoft Excel to analyze data and generate meaningful business insights.
+# 📊 Excel Data Analysis Project
 
-Tools Used
+## 📌 Project Overview
+This project focuses on analyzing data using Microsoft Excel to generate meaningful business insights and support data-driven decision-making.
 
-Microsoft Excel
-Pivot Tables
-Charts and Visualizations
-Excel Formulas
-Data Cleaning
-Project Objectives
+## 🎯 Project Objectives
+- Clean and organize raw data.
+- Analyze data to identify trends and patterns.
+- Create Pivot Tables for data summarization.
+- Develop interactive dashboards.
+- Generate meaningful business insights.
 
-Clean and organize raw data.
-Analyze key performance indicators (KPIs).
-Identify trends and patterns.
-Create an interactive dashboard.
-Project Files
+## 🛠️ Tools & Skills Used
+- Microsoft Excel
+- Pivot Tables
+- Excel Formulas
+- Data Cleaning
+- Charts & Visualizations
+- Dashboard Creation
 
-Excel workbook
-Dashboard screenshots
-Project documentation
-Key Insights
+## 📂 Project Files
+| File Name | Description |
+|---|---|
+| Excel_Project.xlsx | Main Excel workbook |
+| Dashboard.png | Project dashboard screenshot |
+| Dataset.xlsx | Original dataset |
 
-Add the important findings from your analysis here.
+## 📈 Key Insights
+- Add your first key finding here.
+- Add your second key finding here.
+- Add your third key finding here.
+
+## 📷 Dashboard Preview
+![Excel Dashboard](Dashboard.png)
+
+## 👤 Author
+Your Name
+
