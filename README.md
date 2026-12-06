@@ -19,21 +19,6 @@ This project focuses on analyzing data using Microsoft Excel to generate meaning
 - Charts & Visualizations
 - Dashboard Creation
 
-## 📂 Project Files
-| File Name | Description |
-|---|---|
-| Excel_Project.xlsx | Main Excel workbook |
-| Dashboard.png | Project dashboard screenshot |
-| Dataset.xlsx | Original dataset |
-
-## 📈 Key Insights
-- Add your first key finding here.
-- Add your second key finding here.
-- Add your third key finding here.
-
-## 📷 Dashboard Preview
-![Excel Dashboard](Dashboard.png)
-
 ## 👤 Author
-Your Name
+Saliah Soares-Arnum
 
